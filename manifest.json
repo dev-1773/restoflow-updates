@@ -1,11 +1,11 @@
 {
   "product": "RestoFlow",
-  "version": "6.2.13",
+  "version": "6.2.14",
   "schema_version": 1,
   "minimum_version": "6.1.0",
-  "package_url": "https://github.com/dev-1773/restoflow-updates/releases/download/v6.2.13/restoflow-update-v6.2.13.tar.gz",
-  "sha256": "ad668694124652f055497b6dc6a6bea53aab612d2ea5c65e00f834567cd5d35a",
-  "published_at": "2026-12-20T10:18:17.843122+00:00",
+  "package_url": "https://github.com/dev-1773/restoflow-updates/releases/download/v6.2.14/restoflow-update-v6.2.14.tar.gz",
+  "sha256": "8fe98daa96dc9dd08c4dcb79d86d81c89afa0fb015215c35b49e9d60a7884e99",
+  "published_at": "2026-12-20T17:04:11.703372+00:00",
   "notes": [
     "Merge branch 'main' of https://github.com/dev-1773/restoflowIoT"
   ]
